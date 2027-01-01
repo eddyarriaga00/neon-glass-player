@@ -44,6 +44,11 @@
     "title": "The Scientist",
     "youtube": "RB-RcX5DS5A"
   },
+  "1122776156": {
+    "artist": "Coldplay",
+    "title": "Clocks",
+    "youtube": "d020hcWA_Wg"
+  },
   "1122782283": {
     "artist": "Coldplay",
     "title": "Yellow",
@@ -139,10 +144,20 @@
     "title": "This Love",
     "youtube": "XPpTgCho5ZA"
   },
+  "1429194116": {
+    "artist": "Natasha Bedingfield",
+    "title": "Pocketful of Sunshine",
+    "youtube": "gte3BoXKwP0"
+  },
   "1431053623": {
     "artist": "Barry White",
     "title": "You're the First, the Last, My Everything",
     "youtube": "Fcd3XuQwDQQ"
+  },
+  "1438078577": {
+    "artist": "Train",
+    "title": "Drive By",
+    "youtube": "oxqnFJ3lp5k"
   },
   "1440487152": {
     "artist": "LIVE",
@@ -508,6 +523,11 @@
     "artist": "Keane",
     "title": "Somewhere Only We Know",
     "youtube": "Oextk-If8HQ"
+  },
+  "1445834051": {
+    "artist": "Ne-Yo",
+    "title": "Closer",
+    "youtube": "z_aC5xPQ2f4"
   },
   "1445949267": {
     "artist": "Post Malone & Swae Lee",
@@ -924,6 +944,11 @@
     "title": "Semi-Charmed Life",
     "youtube": "MyjTrwOMSO4"
   },
+  "271978750": {
+    "artist": "Third Eye Blind",
+    "title": "How's It Going to Be",
+    "youtube": "Za5wwxsuvhw"
+  },
   "27296131": {
     "artist": "Trick Daddy, Twista & Big D",
     "title": "Let's Go",
@@ -1069,6 +1094,11 @@
     "title": "Wherever You Will Go",
     "youtube": "iAP9AF6DCu4"
   },
+  "425320500": {
+    "artist": "Train",
+    "title": "Hey, Soul Sister",
+    "youtube": "kVpv8-5XWOI"
+  },
   "430514893": {
     "artist": "Natasha Bedingfield",
     "title": "Unwritten",
@@ -1078,6 +1108,11 @@
     "artist": "Miguel",
     "title": "Sure Thing",
     "youtube": "q4GJVOMjCC4"
+  },
+  "440733032": {
+    "artist": "Pitbull",
+    "title": "Give Me Everything (feat. Ne-Yo, Afrojack & Nayer)",
+    "youtube": "EPo5wWmKEaI"
   },
   "500162235": {
     "artist": "The Prodigy",
@@ -1094,10 +1129,20 @@
     "title": "Boogie Wonderland (feat. The Emotions)",
     "youtube": "god7hAPv8f0"
   },
+  "523223738": {
+    "artist": "Earth, Wind & Fire",
+    "title": "Fantasy",
+    "youtube": "1FziicPt9cs"
+  },
   "528437514": {
     "artist": "LINKIN PARK",
     "title": "Numb",
     "youtube": "kXYiU_JCYtU"
+  },
+  "532975790": {
+    "artist": "Earth, Wind & Fire",
+    "title": "Shining Star",
+    "youtube": "Zu9a29UR2dU"
   },
   "560097694": {
     "artist": "Macklemore & Ryan Lewis",
@@ -1148,6 +1193,11 @@
     "artist": "Sade",
     "title": "Paradise",
     "youtube": "C0BLKudnyNo"
+  },
+  "613867349": {
+    "artist": "Flo Rida",
+    "title": "Good Feeling",
+    "youtube": "3OnnDqH6Wj8"
   },
   "64807078": {
     "artist": "Chris Rea",
@@ -1529,6 +1579,11 @@
     "title": "September",
     "youtube": "Gs069dndIYk"
   },
+  "868199261": {
+    "artist": "Becky G",
+    "title": "Shower",
+    "youtube": "50-_oTkmF5I"
+  },
   "89343444": {
     "artist": "Dire Straits",
     "title": "Money for Nothing",
@@ -1553,6 +1608,11 @@
     "artist": "Wiz Khalifa",
     "title": "See You Again (feat. Charlie Puth)",
     "youtube": "RgKAFK5djSk"
+  },
+  "971238507": {
+    "artist": "Flo Rida",
+    "title": "My House",
+    "youtube": "uo35R9zQsAI"
   },
   "976362823": {
     "artist": "Al Green",
